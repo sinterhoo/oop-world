@@ -7,4 +7,12 @@ public class TicketSeller {
 
     TicketOffice ticketOffice;
 
+    public void sellTicket(Audience audience) {
+        if (audience.hasInvitation()) {
+            audience.buyTicket(ticketOffice.getFreeTicket());
+        } else {
+            audience.buyTicket(ticketOffice.getPaidTicket());
+        }
+    }
+
 }

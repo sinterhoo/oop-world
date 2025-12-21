@@ -22,4 +22,15 @@ public class TicketOffice {
     public void plusAmount(BigDecimal fee) {
         this.amount = this.amount.add(fee);
     }
+
+    public Ticket getPaidTicket() {
+        Ticket ticket = getTicket();
+        plusAmount(ticket.getFee());
+        return ticket;
+    }
+
+    public Ticket getFreeTicket() {
+        Ticket ticket = getTicket();
+        return ticket.makeFree();
+    }
 }
