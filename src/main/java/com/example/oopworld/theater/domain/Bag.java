@@ -16,6 +16,7 @@ public class Bag {
     @NonFinal
     Ticket ticket;
 
+    @NonFinal
     Invitation invitation;
 
     public boolean hasInvitation() {
@@ -24,5 +25,9 @@ public class Bag {
 
     public void minusAmount(BigDecimal fee) {
         this.amount = this.amount.subtract(fee);
+    }
+
+    public void removeInvitation(){
+        this.invitation = null;
     }
 }

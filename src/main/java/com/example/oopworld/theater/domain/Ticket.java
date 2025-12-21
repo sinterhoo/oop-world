@@ -9,8 +9,4 @@ public class Ticket {
 
     BigDecimal fee;
 
-    public Ticket makeFree() {
-        return new Ticket(BigDecimal.ZERO);
-    }
-
 }
